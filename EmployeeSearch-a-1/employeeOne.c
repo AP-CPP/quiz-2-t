@@ -23,10 +23,15 @@ PtrToEmployee searchEmployeeByName(PtrToEmployee ptr, int tableSize, char * targ
      return NULL;
 }
 
-/*PtrToEmployee searchEmployeeByPhone(PtrToEmployee ptr, int tableSize, char * phone){
+PtrToEmployee searchEmployeeByPhoneNumber(PtrToEmployee ptr, int tableSize, char * targetPhone){
+    const PtrToEmployee endPtr = ptr + tableSize;
+    for(; ptr < endPtr; ptr++){
+        if(strcmp(ptr->phone, targetPhone) == 0){
+            return (PtrToEmployee) ptr;
+        }
+    }
 }
 
-PtrToEmployee searchEmployeeBySalary(PtrToEmployee ptr, int tableSize, double salar){
+PtrToEmployee searchEmployeeBySalary(PtrToEmployee ptr, int tableSize, double salary){
 
 }
-*/
