@@ -38,12 +38,12 @@ int main(void){
         printf("Employee Phone Number 909-555-1235 is NOT found in the record\n");
     }
 
-    matchPtr = searchEmployeeBySalary(EmployeeTable, EmployeeTableEntries, 6.3);
+    matchPtr = searchEmployeeBySalary(EmployeeTable, EmployeeTableEntries, 6.5);
     if(matchPtr != NULL){
         printf("Employee Salary 6.34 is in record %d\n", matchPtr - EmployeeTable);
     }
     else{
-        printf("Employee Salary 6.34 is NOT found in the record\n");
+        printf("Employee Salary 6.5 is NOT found in the record\n");
     }
 
 

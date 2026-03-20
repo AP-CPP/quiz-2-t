@@ -2,8 +2,8 @@
 #include "employee.h"
 
 
-PtrToEmployee searchEmployeeByNumber(PtrToEmployee ptr, int tableSize, long targetNumber){
-    const PtrToEmployee endPtr = ptr + tableSize;
+PtrToEmployee searchEmployeeByNumber(PtrToConstEmployee ptr, int tableSize, long targetNumber){
+    const PtrToConstEmployee endPtr = ptr + tableSize;
     for(; ptr < endPtr; ptr++){
         if(ptr->number == targetNumber){
             return (PtrToEmployee) ptr;
@@ -12,8 +12,8 @@ PtrToEmployee searchEmployeeByNumber(PtrToEmployee ptr, int tableSize, long targ
     return NULL;
 }
 
-PtrToEmployee searchEmployeeByName(PtrToEmployee ptr, int tableSize, char * targetName){
-    const PtrToEmployee endPtr = ptr + tableSize;
+PtrToEmployee searchEmployeeByName(PtrToConstEmployee ptr, int tableSize, char * targetName){
+    const PtrToConstEmployee endPtr = ptr + tableSize;
     for(; ptr < endPtr; ptr++){
         if(strcmp(ptr->name, targetName) == 0){
             return (PtrToEmployee) ptr;
@@ -22,8 +22,8 @@ PtrToEmployee searchEmployeeByName(PtrToEmployee ptr, int tableSize, char * targ
      return NULL;
 }
 
-PtrToEmployee searchEmployeeByPhoneNumber(PtrToEmployee ptr, int tableSize, char * targetPhone){
-    const PtrToEmployee endPtr = ptr + tableSize;
+PtrToEmployee searchEmployeeByPhoneNumber(PtrToConstEmployee ptr, int tableSize, char * targetPhone){
+    const PtrToConstEmployee endPtr = ptr + tableSize;
     for(; ptr < endPtr; ptr++){
         if(strcmp(ptr->phone, targetPhone) == 0){
             return (PtrToEmployee) ptr;
@@ -32,8 +32,8 @@ PtrToEmployee searchEmployeeByPhoneNumber(PtrToEmployee ptr, int tableSize, char
     return NULL;
 }
 
-PtrToEmployee searchEmployeeBySalary(PtrToEmployee ptr, int tableSize, double targetSalary){
-    const PtrToEmployee endPtr = ptr + tableSize;
+PtrToEmployee searchEmployeeBySalary(PtrToConstEmployee ptr, int tableSize, double targetSalary){
+    const PtrToConstEmployee endPtr = ptr + tableSize;
     for(; ptr < endPtr; ptr++){
         if(ptr->salary == targetSalary){
             return (PtrToEmployee) ptr;
