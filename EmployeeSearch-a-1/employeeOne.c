@@ -8,7 +8,6 @@ PtrToEmployee searchEmployeeByNumber(PtrToEmployee ptr, int tableSize, long targ
         if(ptr->number == targetNumber){
             return (PtrToEmployee) ptr;
         }
-        
     }
     return NULL;
 }
@@ -30,8 +29,15 @@ PtrToEmployee searchEmployeeByPhoneNumber(PtrToEmployee ptr, int tableSize, char
             return (PtrToEmployee) ptr;
         }
     }
+    return NULL;
 }
 
-PtrToEmployee searchEmployeeBySalary(PtrToEmployee ptr, int tableSize, double salary){
-
+PtrToEmployee searchEmployeeBySalary(PtrToEmployee ptr, int tableSize, double targetSalary){
+    const PtrToEmployee endPtr = ptr + tableSize;
+    for(; ptr < endPtr; ptr++){
+        if(ptr->salary == targetSalary){
+            return (PtrToEmployee) ptr;
+        }
+    }
+    return NULL;
 }
